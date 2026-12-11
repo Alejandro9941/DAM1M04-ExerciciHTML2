@@ -65,3 +65,15 @@
 .cover-four { color: #f4d8ad; background: linear-gradient(140deg, #6d211c, #d19b54 50%, #311a17); }
 .cover-five { color: #fce7d1; background: radial-gradient(circle at 50% 40%, #d28c72, #703e3b 60%, #281d22); }
 
+.album-card h3 { margin-top: 18px; font-family: 'Playfair Display', serif; font-size: 18px; }
+.album-card .year { color: #a77a3b; font-size: 10px; font-weight: 800; margin: 4px 0 9px; }
+.album-card p:last-child { color: #71695f; font-size: 11px; line-height: 1.7; }
+.single-list { max-width: 850px; }
+
+.single-list > div { display: flex; align-items: center; gap: 22px; padding: 17px 0; border-bottom: 1px solid #d5cbbb; }
+.single-list span { color: #a77a3b; font-size: 11px; }
+.single-list strong { flex: 1; font-family: 'Playfair Display', serif; font-size: 18px; }
+.single-list small, .single-list em { color: #81786c; font-size: 10px; }
+.listen-section { display: flex; gap: 8%; align-items: center; padding: 90px 9%; background: #211b17; }
+.listen-copy { flex: 1; }
+
