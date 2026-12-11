@@ -82,3 +82,6 @@
 .spotify-frame { flex: 1.2; min-width: 0; }
 .spotify-frame iframe { border: 0; border-radius: 12px; }
 
+@keyframes tab-show { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 760px) { .album-grid { justify-content: center; } .album-card { flex-basis: 42%; } .listen-section { flex-direction: column; align-items: stretch; padding: 70px 7%; } }
+@media (max-width: 480px) { .album-card { flex-basis: 100%; max-width: 330px; } .single-list > div { gap: 10px; flex-wrap: wrap; } .single-list strong { min-width: 60%; } }
