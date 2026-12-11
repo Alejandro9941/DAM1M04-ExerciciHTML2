@@ -7,7 +7,51 @@
 .discography-section .eyebrow {
     color: #9a7137;
 }
+
 .tabs {
     display: flex; flex-wrap: wrap;
 }
 
+.tabs > input {
+    position: absolute;
+    opacity: 0;
+}
+.tabs > label {
+    cursor: pointer;
+    padding: 12px 25px;
+    border-bottom: 2px solid #d5cbbb;
+    color: #81786c;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.tabs > input:checked + label {
+    color: #8d632d;
+    border-color: #a77a3b;
+}
+
+.tabs > input:focus-visible + label {
+    outline: 2px solid #a77a3b;
+    outline-offset: 3px;
+}
+
+.tab-panel {
+    display: none;
+    width: 100%;
+    padding-top: 35px;
+}
+
+#tab-albums:checked ~ .albums-panel, #tab-singles:checked ~ .singles-panel {
+    display: block;
+    animation: tab-show .5s ease;
+}
+
+.album-grid { display: flex;
+    flex-wrap: wrap; gap: 28px;
+}
+
+.album-card { flex: 1 1 190px; min-width: 180px; max-width: 260px; transition: transform .35s, box-shadow .35s; }
+.album-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 18px 30px #1a17131c; }
+.cover { aspect-ratio: 1; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; text-align: center; box-shadow: 0 10px 20px #0002; overflow: hidden; }
+.cover span { font-size: 8px; letter-spacing: 2px; }
