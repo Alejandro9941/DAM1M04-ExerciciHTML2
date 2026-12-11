@@ -217,3 +217,12 @@
 @keyframes equalize { from { transform: scaleY(.35); } to { transform: scaleY(1); } }
 @keyframes orbit-spin { to { transform: rotate(360deg); } }
 
+.scroll-reveal { opacity: 1; transform: none; }
+@supports (animation-timeline: view()) {
+    .scroll-reveal {
+        animation: scroll-reveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 35%;
+    }
+}
+
