@@ -151,3 +151,18 @@
     .news-card { animation: reveal-up linear both; animation-timeline: view(); animation-range: entry 0% entry 75%; }
 }
 
+@media (max-width: 760px) {
+    .hero { min-height: 600px; background-position: 58% center; padding: 70px 7%; }
+    .hero h1 { letter-spacing: -5px; }
+    .hero-side-note { display: none; }
+    .intro-layout, .album-feature { flex-direction: column; }
+    .intro-photo { width: 100%; }
+    .intro-photo img { height: 360px; }
+    .album-feature-art { width: 100%; min-height: 390px; }
+    .album-feature-copy { padding: 65px 8%; }
+    .stats-row { gap: 12px; }
+    .stats-row strong { font-size: 23px; }
+    .news-card { gap: 15px; }
+    .cta-strip { flex-direction: column; text-align: center; }
+}
+
