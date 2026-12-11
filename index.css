@@ -30,3 +30,11 @@
 .hero h1 span { color: var(--gold);
 }
 
+.hero-slogan {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-style: italic;
+    margin: 25px 0 12px;
+}
+
