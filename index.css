@@ -1,0 +1,10 @@
+.hero {
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    overflow: hidden;
+    background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Mars_en_concierto.jpg') center 36%/cover;
+}
+
