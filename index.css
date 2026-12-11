@@ -206,3 +206,14 @@
     animation: orbit-spin 18s linear infinite;
 }
 
+.wave-bar { fill: #a77a3b; transform-box: fill-box; transform-origin: center; animation: equalize .85s ease-in-out infinite alternate; }
+.bar-two, .bar-six { animation-delay: .2s; }
+.bar-three, .bar-seven { animation-delay: .4s; }
+.bar-four, .bar-eight { animation-delay: .1s; }
+.bar-five { animation-delay: .3s; }
+#pause-motion:checked ~ .motion-art .sound-orbit,
+#pause-motion:checked ~ .motion-art .wave-bar { animation-play-state: paused; }
+.motion-caption { display: block; color: #9a7137; font-size: 9px; font-weight: 800; letter-spacing: 4px; }
+@keyframes equalize { from { transform: scaleY(.35); } to { transform: scaleY(1); } }
+@keyframes orbit-spin { to { transform: rotate(360deg); } }
+
