@@ -193,3 +193,16 @@
     transition: background .3s, color .3s;
 }
 
+.motion-pause-button:hover { background: #a77a3b; color: #fff; }
+.motion-toggle:focus-visible + .motion-pause-button { outline: 2px solid #111; outline-offset: 4px; }
+.motion-art { flex: 1; max-width: 540px; text-align: center; }
+.sound-visual { width: 100%; overflow: visible; }
+.sound-orbit {
+    fill: none;
+    stroke: #d7ad62;
+    stroke-width: 1.5;
+    stroke-dasharray: 8 9;
+    transform-origin: center;
+    animation: orbit-spin 18s linear infinite;
+}
+
