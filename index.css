@@ -166,3 +166,13 @@
     .cta-strip { flex-direction: column; text-align: center; }
 }
 
+.motion-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7%;
+    padding: 85px 9%;
+    background: #f5f0e7;
+    color: #11100f;
+}
+
