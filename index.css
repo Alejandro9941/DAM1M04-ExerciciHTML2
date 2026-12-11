@@ -45,3 +45,31 @@
     margin-bottom: 30px;
 }
 
+.hero-side-note {
+    position: absolute;
+    right: 4%;
+    top: 50%;
+    writing-mode: vertical-rl;
+    color: var(--gold-light);
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.hero-bottom-line {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #b6aea4;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+.intro-section {
+    background: var(--cream);
+    color: var(--black);
+}
+
