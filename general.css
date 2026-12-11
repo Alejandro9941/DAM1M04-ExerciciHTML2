@@ -71,3 +71,13 @@ h1 em, h2 em { color: var(--gold); font-weight: 700; }
     .section { padding: 75px 7%; }
 }
 
+@media (max-width: 560px) {
+    .brand { font-size: 12px; letter-spacing: 2px; }
+    .page-hero { min-height: 320px; padding: 70px 7%; }
+    .site-footer { justify-content: center; text-align: center; }
+    .social-links { justify-content: center; }
+    .copyright { text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
