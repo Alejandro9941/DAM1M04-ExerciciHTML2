@@ -38,3 +38,10 @@
     margin: 25px 0 12px;
 }
 
+.hero-intro {
+    max-width: 420px;
+    color: #d0c9bf;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
