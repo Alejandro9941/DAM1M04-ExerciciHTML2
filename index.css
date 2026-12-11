@@ -14,3 +14,10 @@
     background: linear-gradient(90deg, rgba(12,11,10,.96) 0%, rgba(12,11,10,.76) 42%, rgba(12,11,10,.15) 100%);
 }
 
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 590px;
+    animation: hero-appear 1.2s ease both;
+}
+
