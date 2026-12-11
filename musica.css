@@ -55,3 +55,7 @@
 .album-card:hover { transform: translateY(-10px) scale(1.02); box-shadow: 0 18px 30px #1a17131c; }
 .cover { aspect-ratio: 1; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; text-align: center; box-shadow: 0 10px 20px #0002; overflow: hidden; }
 .cover span { font-size: 8px; letter-spacing: 2px; }
+
+.cover strong { font-family: 'Playfair Display', serif; font-size: clamp(18px, 2vw, 27px); line-height: 1; }
+.cover small { font-size: 9px; letter-spacing: 3px; }
+
