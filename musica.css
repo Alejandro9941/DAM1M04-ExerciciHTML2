@@ -77,3 +77,8 @@
 .listen-section { display: flex; gap: 8%; align-items: center; padding: 90px 9%; background: #211b17; }
 .listen-copy { flex: 1; }
 
+.listen-copy h2 { font-size: clamp(40px, 5vw, 62px); margin-bottom: 20px; }
+.listen-copy > p:last-child { max-width: 350px; color: #bcb3a8; font-size: 12px; }
+.spotify-frame { flex: 1.2; min-width: 0; }
+.spotify-frame iframe { border: 0; border-radius: 12px; }
+
