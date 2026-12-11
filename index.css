@@ -91,5 +91,16 @@
     height: 470px;
     object-fit: cover;
     filter: saturate(.75);
+    position: absolute;
+    bottom: 18px; left: 18px;
+    background: var(--gold);
+    color: var(--black);
+    padding: 7px 12px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro-copy { flex: 1;
 }
 
