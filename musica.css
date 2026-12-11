@@ -59,3 +59,9 @@
 .cover strong { font-family: 'Playfair Display', serif; font-size: clamp(18px, 2vw, 27px); line-height: 1; }
 .cover small { font-size: 9px; letter-spacing: 3px; }
 
+.cover-one { color: #fff2d6; background: radial-gradient(circle at 50% 30%, #e8ad61, #78452d 60%, #38241e); }
+.cover-two { color: #f8e9c9; background: linear-gradient(145deg, #a63e2e, #241e1b 65%); }
+.cover-three { color: #fff1a7; background: radial-gradient(circle, #e6b849, #81511e 55%, #292018); }
+.cover-four { color: #f4d8ad; background: linear-gradient(140deg, #6d211c, #d19b54 50%, #311a17); }
+.cover-five { color: #fce7d1; background: radial-gradient(circle at 50% 40%, #d28c72, #703e3b 60%, #281d22); }
+
