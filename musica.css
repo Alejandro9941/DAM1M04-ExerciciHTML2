@@ -1,0 +1,13 @@
+.music-hero {
+    background-image: linear-gradient(90deg, rgba(17,16,15,.96), rgba(17,16,15,.58)), url('https://commons.wikimedia.org/wiki/Special:FilePath/BrunoMars24KMagicWorldTourLive.jpg'); }
+.discography-section {
+    background: var(--cream); color: var(--black);
+}
+
+.discography-section .eyebrow {
+    color: #9a7137;
+}
+.tabs {
+    display: flex; flex-wrap: wrap;
+}
+
