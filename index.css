@@ -104,3 +104,16 @@
 .intro-copy { flex: 1;
 }
 
+.news-card .eyebrow {
+    margin-bottom: 5px;
+    font-size: 8px;
+}
+.news-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+.news-card p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 11px;
+}
+
