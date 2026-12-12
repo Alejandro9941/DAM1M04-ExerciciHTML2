@@ -149,3 +149,51 @@
     object-fit: cover;
 }
 
+.gallery-image figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 45px 25px 22px;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    background: linear-gradient(transparent, #000b);
+}
+
+#photo-one:checked ~ .gallery-images .image-one, #photo-two:checked ~ .gallery-images .image-two, #photo-three:checked ~ .gallery-images .image-three {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.gallery-controls label {
+    width: 45px;
+    height: 38px;
+    border: 1px solid #b9a98e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #776b5b;
+    font-size: 10px;
+    cursor: pointer;
+    transition: background .3s, color .3s;
+}
+
+.gallery-controls label:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+#photo-one:checked ~ .gallery-controls label[for="photo-one"], #photo-two:checked ~ .gallery-controls label[for="photo-two"], #photo-three:checked ~ .gallery-controls label[for="photo-three"] {
+    background: var(--gold);
+    color: var(--black);
+    border-color: var(--gold);
+}
+
