@@ -46,3 +46,19 @@
     border-color: #a77a3b;
 }
 
+#filter-all:checked ~ .concert-filters label[for='filter-all'], #filter-next:checked ~ .concert-filters label[for='filter-next'], #filter-sold:checked ~ .concert-filters label[for='filter-sold'] {
+    background: #a77a3b;
+    color: white;
+    border-color: #a77a3b;
+}
+
+#filter-all:focus-visible ~ .concert-filters label[for='filter-all'], #filter-next:focus-visible ~ .concert-filters label[for='filter-next'], #filter-sold:focus-visible ~ .concert-filters label[for='filter-sold'] {
+    outline: 2px solid #a77a3b;
+    outline-offset: 3px;
+}
+
+.concert-list {
+    display: flex;
+    flex-direction: column;
+}
+
