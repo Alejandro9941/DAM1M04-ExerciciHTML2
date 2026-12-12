@@ -198,3 +198,15 @@
     padding: 14px;
 }
 
+.contact-form input:invalid,
+.contact-form select:invalid,
+.contact-form textarea:invalid {
+    border-color: #a76b63;
+}
+
+.contact-form input:valid,
+.contact-form select:valid,
+.contact-form textarea:valid {
+    border-color: #79a987;
+}
+
