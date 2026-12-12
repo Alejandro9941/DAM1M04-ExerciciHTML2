@@ -3,3 +3,8 @@
     gap: 30px;
 }
 
+.contact-info, .contact-form {
+    flex: 1;
+    min-width: 0;
+}
+
