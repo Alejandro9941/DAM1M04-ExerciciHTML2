@@ -160,3 +160,12 @@
     margin: 12px 0 5px;
 }
 
+.contact-details a {
+    color: #f5f0e7;
+    word-break: break-word;
+}
+
+.contact-map {
+    border-radius: 8px;
+}
+
