@@ -122,3 +122,23 @@
     color: #a34a3d;
 }
 
+.button-small {
+    min-height: 38px;
+    padding: 0 14px;
+    font-size: 8px;
+    color: #8d632d;
+}
+
+.disabled-link {
+    background: #ddd4c8;
+    border-color: #ddd4c8;
+    color: #8c8378;
+    pointer-events: none;
+}
+
+.fake-ticket-note {
+    color: #82786b;
+    font-size: 10px;
+    margin-top: 20px;
+}
+
