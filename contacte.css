@@ -103,3 +103,20 @@
     }
 }
 
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        opacity: 0;
+    }
+    .menu-toggle:focus + .menu-button {
+        outline: 2px solid #d7ad62;
+    }
+    .main-nav {
+        visibility: hidden;
+    }
+    .menu-toggle:checked ~ .main-nav {
+        visibility: visible;
+    }
+}
+
