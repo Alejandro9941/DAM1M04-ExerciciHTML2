@@ -83,3 +83,23 @@
     margin-top: 25px;
 }
 
+@keyframes entrada {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 800px) {
+    .contact-layout {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-form {
+        animation: none;
+    }
+    .contact-form input, .contact-form select, .contact-form textarea {
+        transition: none;
+    }
+}
+
