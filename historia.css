@@ -102,3 +102,25 @@
     padding-left: 35px;
 }
 
+.timeline-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.gallery-section {
+    padding: 90px 9%;
+    background: var(--cream);
+    color: var(--black);
+}
+
+.gallery {
+    max-width: 900px;
+    margin: auto;
+}
+
