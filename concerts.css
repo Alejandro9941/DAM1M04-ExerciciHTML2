@@ -142,3 +142,11 @@
     margin-top: 20px;
 }
 
+#filter-next:checked ~ .concert-list .sold, #filter-sold:checked ~ .concert-list .available {
+    display: none;
+}
+
+#filter-next:checked ~ .concert-list .available, #filter-sold:checked ~ .concert-list .sold {
+    animation: filter-in .4s ease;
+}
+
