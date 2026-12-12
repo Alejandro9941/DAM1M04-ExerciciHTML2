@@ -1,0 +1,17 @@
+.history-hero {
+    background-image: linear-gradient(90deg, rgba(17,16,15,.96), rgba(17,16,15,.58)), url('https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Mars.jpg');
+}
+
+.biography {
+    display: flex;
+    gap: 9%;
+    align-items: center;
+    background: var(--cream);
+    color: var(--black);
+}
+
+.bio-image {
+    flex: 0 0 34%;
+    position: relative;
+}
+
