@@ -120,3 +120,15 @@
     }
 }
 
+.contact-page .page-hero {
+    background: #191715;
+    border-bottom: 1px solid #554735;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.contact-layout {
+    align-items: flex-start;
+    gap: 35px;
+}
+
