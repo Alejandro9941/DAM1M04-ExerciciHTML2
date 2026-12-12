@@ -8,3 +8,13 @@
     min-width: 0;
 }
 
+.contact-info p, .contact-form p {
+    margin: 15px 0;
+    color: #aaa39a;
+}
+
+.contact-info h3 {
+    color: #d7ad62;
+    margin-top: 20px;
+}
+
