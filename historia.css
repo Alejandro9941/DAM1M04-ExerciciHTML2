@@ -37,3 +37,17 @@
     flex: 1;
 }
 
+.bio-text .eyebrow, .timeline-section .eyebrow, .gallery-section .eyebrow {
+    color: #9a7137;
+}
+
+.bio-text h2 {
+    margin-bottom: 25px;
+}
+
+.bio-text p:not(.eyebrow) {
+    color: #625b53;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
