@@ -62,3 +62,42 @@
     flex-direction: column;
 }
 
+.concert-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 18px;
+    border-top: 1px solid #d5cbbb; transition: background .3s, transform .3s;
+}
+
+.concert-card:hover {
+    background: #eee5d7;
+    transform: translateX(5px);
+}
+
+.concert-date {
+    width: 70px;
+    text-align: center;
+    border-right: 1px solid #cdbfa9;
+    padding-right: 18px;
+    flex: 0 0 70px;
+    display: flex;
+    flex-direction: column;
+}
+
+.concert-date strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    line-height: 1;
+}
+
+.concert-date span {
+    color: #9a7137;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.concert-info {
+    flex: 1;
+}
+
