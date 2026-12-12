@@ -132,3 +132,18 @@
     gap: 35px;
 }
 
+.contact-info {
+    background: #191715;
+    border: 1px solid #554735;
+    border-radius: 12px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.contact-photo {
+    display: block;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
