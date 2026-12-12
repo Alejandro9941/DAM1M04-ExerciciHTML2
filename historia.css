@@ -197,3 +197,5 @@
     border-color: var(--gold);
 }
 
+@keyframes timeline-in { from { opacity: 0; transform: translateX(-15px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 700px) { .biography { flex-direction: column; align-items: stretch; } .bio-image img { height: 370px; } .timeline::before { left: 78px; } .timeline-item { gap: 20px; } .timeline-year { flex-basis: 60px; font-size: 18px; } .timeline-item::before { left: 73px; } .timeline-item div { padding-left: 25px; } .gallery-images { height: 330px; } }
