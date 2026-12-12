@@ -34,3 +34,30 @@
     margin-top: 20px;
 }
 
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    background: #191715;
+    border: 1px solid #554735;
+    border-radius: 6px;
+    animation: entrada 0.5s;
+}
+
+.contact-form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 12px;
+    background: #11100f;
+    color: #f5f0e7;
+    border: 1px solid #aaa39a;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
