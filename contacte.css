@@ -188,3 +188,13 @@
     margin-top: 20px;
 }
 
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+    border-radius: 6px;
+    padding: 14px;
+}
+
