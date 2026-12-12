@@ -73,3 +73,13 @@
     border-color: #e58b82;
 }
 
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #d7ad62;
+}
+
+.contact-form button {
+    margin-top: 25px;
+}
+
