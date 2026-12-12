@@ -11,3 +11,38 @@
     color: #9a7137;
 }
 
+.section-note {
+    max-width: 690px;
+    color: #71695f;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.concert-filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.concert-filter-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.concert-filters label {
+    border: 1px solid #c9bdab;
+    padding: 10px 17px;
+    color: #71695f;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: background .3s, color .3s;
+}
+
+.concert-filters label:hover {
+    border-color: #a77a3b;
+}
+
