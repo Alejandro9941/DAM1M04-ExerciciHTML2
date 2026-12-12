@@ -221,3 +221,15 @@
     transition: background 0.3s;
 }
 
+.contact-form button:hover {
+    background: #f0cc8a;
+}
+
+@media (max-width: 800px) {
+    .contact-info, .contact-form { width: 100%; padding: 20px; }
+    .contact-photo { height: 210px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contact-form button { transition: none; }
+}
