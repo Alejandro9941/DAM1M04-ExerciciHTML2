@@ -67,3 +67,9 @@
     border-color: green;
 }
 
+.contact-form input:invalid,
+.contact-form select:invalid,
+.contact-form textarea:invalid {
+    border-color: #e58b82;
+}
+
