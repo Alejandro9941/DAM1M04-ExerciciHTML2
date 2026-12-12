@@ -1,0 +1,13 @@
+.concerts-hero {
+    background-image: linear-gradient(90deg, rgba(17,16,15,.96), rgba(17,16,15,.58)), url('https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Mars_en_concierto.jpg');
+}
+
+.tour-section {
+    background: var(--cream);
+    color: var(--black);
+}
+
+.tour-section .eyebrow {
+    color: #9a7137;
+}
+
